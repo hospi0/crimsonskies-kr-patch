@@ -1,0 +1,25 @@
+# 공식 한글 글(unicode_KO.dat)에 같은 문장이 있어 컷신 자막으로 이미 뜰 수 있는 음성 — 실기에서 두 번 뜨면 빌더에서 뺀다
+Map_Transitions_001_NATHAN
+Map_Transitions_002_NATHAN
+Map_Transitions_003_NATHAN
+Map_Transitions_004_NATHAN
+CH_Sc2_Opening_001_EYEINSKY
+CH_Sc2_Opening_002_BETTY
+CH_Sc2_Opening_003_NATHAN
+AX_Navajo_100_SOLOHO
+AX_Navajo_101_NATHAN
+AX_Navajo_102_SOLOHO
+AX_Navajo_103_SOLOHO
+AX_Navajo_104_SOLOHO
+Starker_Sturm_600_KAHN
+Starker_Sturm_601_NATHAN
+Starker_Sturm_602_KAHN
+Starker_Sturm_603_BETTY
+Starker_Sturm_604_NATHAN
+SH_Seacave_100_BIGJOHN
+SH_Seacave_101_NATHAN
+SH_Seacave_102_BIGJOHN
+LC_Gauntlet1_001_BETTY
+LC_Gauntlet2_020_BIGJOHN
+LC_Gauntlet2_021_NATHAN
+CH_Rescue_Betty_038_NATHAN
